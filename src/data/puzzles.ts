@@ -3702,6 +3702,96 @@ export const puzzles: Puzzle[] = [
     ],
   },
 
+  {
+    id: 410,
+    groups: [
+      { category: "미술관 작품 전시 방식", words: ["벽면전시", "진열장전시", "받침대전시", "영상전시"], difficulty: 1 },
+      { category: "미술 작품 감상 요소", words: ["화풍", "주제", "표현기법", "작가국적"], difficulty: 2 },
+      { category: "전시실 안내물", words: ["작품캡션", "도슨트시간표", "동선지도", "오디오가이드번호"], difficulty: 3 },
+      { category: "미술관 안전 관람 수칙", words: ["전시선넘지않기", "작품앞오래막지않기", "조용히대화하기", "플래시비추지않기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 411,
+    groups: [
+      { category: "광고 기획서 내용", words: ["타깃고객", "핵심메시지", "예산안", "매체계획"], difficulty: 1 },
+      { category: "광고 촬영 현장 역할", words: ["광고감독", "광고모델", "헤어스타일리스트", "소품팀"], difficulty: 2 },
+      { category: "광고 영상 구성", words: ["도입장면", "제품소개", "핵심문구", "행동유도"], difficulty: 3 },
+      { category: "광고 공개 전 검토", words: ["상표표기", "문구오탈자", "음량균형", "초상권동의"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 412,
+    groups: [
+      { category: "브런치 메뉴의 달걀 요리", words: ["에그베네딕트", "프리타타", "스크램블에그", "수란"], difficulty: 1 },
+      { category: "브런치에 곁들이는 과일", words: ["라즈베리", "무화과", "석류알", "오렌지조각"], difficulty: 2 },
+      { category: "브런치 카페 음료", words: ["자몽에이드", "레몬에이드", "루이보스티", "캐모마일티"], difficulty: 3 },
+      { category: "브런치 상차림 준비", words: ["냅킨접기", "커트러리놓기", "접시데우기", "물잔채우기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 413,
+    groups: [
+      { category: "도시 텃밭 재배 상자", words: ["목재화분상자", "패브릭화분", "스티로폼상자", "플라스틱화분"], difficulty: 1 },
+      { category: "텃밭에서 기르는 잎채소", words: ["상추", "깻잎", "청경채", "루꼴라"], difficulty: 2 },
+      { category: "텃밭 해충 방제 도구", words: ["끈끈이트랩", "해충방제망", "천연기피제", "해충포집통"], difficulty: 3 },
+      { category: "텃밭 작물 돌보기", words: ["모종심기", "솎아내기", "잡초뽑기", "해충살피기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 414,
+    groups: [
+      { category: "웹툰 제작용 그림 도구", words: ["액정태블릿", "스타일러스펜", "손목보호장갑", "단축키키보드"], difficulty: 1 },
+      { category: "웹툰 콘티에 쓰는 요소", words: ["컷분할", "말풍선", "대사", "시점"], difficulty: 2 },
+      { category: "웹툰 캐릭터 설정", words: ["이름", "성격", "직업", "말투"], difficulty: 3 },
+      { category: "웹툰 원고 마감 과정", words: ["스케치완성", "선화작업", "채색", "업로드예약"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 415,
+    groups: [
+      { category: "데스크톱 컴퓨터 핵심 부품", words: ["중앙처리장치", "메인보드", "메모리", "그래픽카드"], difficulty: 1 },
+      { category: "컴퓨터 냉각 부품", words: ["CPU쿨러", "케이스팬", "수랭라디에이터", "써멀패드"], difficulty: 2 },
+      { category: "컴퓨터 조립 도구", words: ["십자드라이버", "정전기방지밴드", "케이블타이", "서멀그리스"], difficulty: 3 },
+      { category: "조립 뒤 컴퓨터 점검", words: ["전원켜기", "운영체제설치", "드라이버설치", "온도확인"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 416,
+    groups: [
+      { category: "게임 개발 직군", words: ["게임기획자", "게임프로그래머", "게임그래픽디자이너", "사운드디자이너"], difficulty: 1 },
+      { category: "게임 기획서 요소", words: ["게임목표", "조작방법", "캐릭터설정", "보상체계"], difficulty: 2 },
+      { category: "게임 개발 테스트", words: ["오류재현", "난이도점검", "조작감확인", "밸런스조정"], difficulty: 3 },
+      { category: "게임 출시 준비", words: ["등급분류신청", "스토어등록", "홍보영상제작", "업데이트계획"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 417,
+    groups: [
+      { category: "천문관의 관측 장비", words: ["굴절망원경", "반사망원경", "천체카메라", "분광기"], difficulty: 1 },
+      { category: "천문관 돔 상영 요소", words: ["별자리투영", "은하영상", "행성모형", "해설음성"], difficulty: 2 },
+      { category: "밤하늘에서 관측하는 천체", words: ["토성", "안드로메다은하", "오리온성운", "플레이아데스성단"], difficulty: 3 },
+      { category: "별 관측 준비물", words: ["붉은빛손전등", "방한외투", "관측일지", "별자리앱"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 418,
+    groups: [
+      { category: "학교 방송부 장비", words: ["조정실콘솔", "인터폰", "헤드셋마이크", "방송용컴퓨터"], difficulty: 1 },
+      { category: "교내 방송 대본 순서", words: ["방송시작안내", "오늘의소식", "행사공지", "방송마무리"], difficulty: 2 },
+      { category: "방송부 음향 점검", words: ["마이크테스트", "배경음악확인", "스피커음량조절", "잡음확인"], difficulty: 3 },
+      { category: "방송부 당번 업무", words: ["사연함확인", "대본인쇄", "장비전원끄기", "방송일지작성"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 419,
+    groups: [
+      { category: "해외여행 환전 전 확인", words: ["현지통화확인", "환전한도확인", "수령지점확인", "신청일확인"], difficulty: 1 },
+      { category: "환전 가능한 주요 통화", words: ["미국달러", "유로", "일본엔", "영국파운드"], difficulty: 2 },
+      { category: "환율표에서 보는 항목", words: ["매매기준율", "살때환율", "팔때환율", "환전수수료"], difficulty: 3 },
+      { category: "여행용 현금 보관 방법", words: ["지갑나눠넣기", "호텔금고이용", "복사본따로보관", "분실연락처기록"], difficulty: 4 },
+    ],
+  },
 ];
 
 export function getTodaysPuzzle(): Puzzle {
