@@ -3792,6 +3792,96 @@ export const puzzles: Puzzle[] = [
       { category: "여행용 현금 보관 방법", words: ["지갑나눠넣기", "호텔금고이용", "복사본따로보관", "분실연락처기록"], difficulty: 4 },
     ],
   },
+  {
+    id: 420,
+    groups: [
+      { category: "향초의 왁스 종류", words: ["파라핀왁스", "비즈왁스", "팜왁스", "젤왁스"], difficulty: 1 },
+      { category: "캔들 용기 재질", words: ["유리컵", "틴케이스", "도자기잔", "내열유리용기"], difficulty: 2 },
+      { category: "향초 향 계열", words: ["라벤더향", "시트러스향", "우디향", "파우더향"], difficulty: 3 },
+      { category: "향초 안전 수칙", words: ["환기하며태우기", "불붙은채방치않기", "가연물치우기", "완전히식힌뒤뚜껑닫기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 421,
+    groups: [
+      { category: "보호동물 입양 상담 내용", words: ["주거형태", "가족동의", "알레르기여부", "돌봄시간"], difficulty: 1 },
+      { category: "입양 동물 건강 기록", words: ["구충일", "접종이력", "중성화여부", "건강검진결과"], difficulty: 2 },
+      { category: "반려동물 맞이 준비", words: ["급수기", "울타리문", "발톱깎이", "칫솔세트"], difficulty: 3 },
+      { category: "입양 첫 주 돌봄", words: ["숨을곳마련", "조용한공간유지", "식사량기록", "배변상태관찰"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 422,
+    groups: [
+      { category: "신문 제작 단계", words: ["기사취재", "원고작성", "원고검토", "인쇄발행"], difficulty: 1 },
+      { category: "신문 지면 구성", words: ["1면", "사회면", "문화면", "스포츠면"], difficulty: 2 },
+      { category: "신문 편집 도구", words: ["편집용컴퓨터", "레이아웃프로그램", "사진스캐너", "교정지"], difficulty: 3 },
+      { category: "신문 배달 준비", words: ["신문묶음", "배달가방", "배달명단", "배달수레"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 423,
+    groups: [
+      { category: "마라톤 대회 참가 물품", words: ["배번", "기록칩", "팔밴드", "스포츠양말"], difficulty: 1 },
+      { category: "마라톤 길목 표지", words: ["출발게이트", "계측매트", "응원펜스", "코스유도원"], difficulty: 2 },
+      { category: "달리기 전 준비 운동", words: ["목돌리기", "종아리늘리기", "허벅지늘리기", "발목돌리기"], difficulty: 3 },
+      { category: "마라톤 완주 뒤 관리", words: ["쿨다운걷기", "전해질음료마시기", "스트레칭", "기록확인"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 424,
+    groups: [
+      { category: "라디오 드라마 음향 효과", words: ["문여는소리", "발자국소리", "전화벨소리", "빗소리"], difficulty: 1 },
+      { category: "라디오 드라마 연기 지시", words: ["감정표현", "대사속도", "호흡간격", "발음점검"], difficulty: 2 },
+      { category: "라디오 녹음 장비", words: ["마이크윈드스크린", "스튜디오마이크", "헤드폰앰프", "녹음부스"], difficulty: 3 },
+      { category: "라디오 드라마 제작 순서", words: ["대본리딩", "배역선정", "효과음삽입", "전파송신"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 425,
+    groups: [
+      { category: "자동판매기 판매 품목", words: ["탄산수", "착즙음료", "에너지바", "즉석수프"], difficulty: 1 },
+      { category: "자동판매기 결제 수단", words: ["동전투입", "지폐투입", "교통카드태그", "휴대폰결제"], difficulty: 2 },
+      { category: "자동판매기 관리 업무", words: ["상품채우기", "잔돈보충", "유통기한확인", "고장신고"], difficulty: 3 },
+      { category: "자동판매기 이용 안내", words: ["상품번호누르기", "결제방식고르기", "구매버튼누르기", "상품꺼내기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 426,
+    groups: [
+      { category: "전통혼례 신랑 예복", words: ["관모", "단령", "각대", "목화"], difficulty: 1 },
+      { category: "신부 전통 머리장식", words: ["떨잠", "봉황잠", "댕기", "용잠"], difficulty: 2 },
+      { category: "전통 혼례 절차", words: ["전안례", "교배례", "합근례", "폐백"], difficulty: 3 },
+      { category: "전통 혼례 상차림", words: ["대추", "곶감", "육포", "유과"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 427,
+    groups: [
+      { category: "화상 회의 화면 기능", words: ["화면공유", "발언요청표시", "대화창", "가상배경"], difficulty: 1 },
+      { category: "화상 회의 참가 전 점검", words: ["카메라켜기", "마이크켜기", "통신상태확인", "회의링크확인"], difficulty: 2 },
+      { category: "화상 회의 진행 역할", words: ["회의주최자", "발표자", "회의서기", "참가자"], difficulty: 3 },
+      { category: "화상 회의 예절", words: ["발언전음소거해제", "차례지켜말하기", "회의중자리비우지않기", "자료미리읽기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 428,
+    groups: [
+      { category: "온라인 강의 수강 도구", words: ["노트북", "태블릿", "유선헤드셋", "공책과펜"], difficulty: 1 },
+      { category: "온라인 강의 화면 구성", words: ["강의영상", "목차목록", "학습진도", "질문게시판"], difficulty: 2 },
+      { category: "온라인 학습 습관", words: ["학습시간정하기", "알림끄기", "핵심내용필기", "복습일정잡기"], difficulty: 3 },
+      { category: "온라인 강의 과제 제출", words: ["파일첨부", "마감시간확인", "제출버튼누르기", "제출완료확인"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 429,
+    groups: [
+      { category: "새 관찰 준비 장비", words: ["단안망원경", "위장망토", "관찰의자", "녹음펜"], difficulty: 1 },
+      { category: "새 관찰 기록 항목", words: ["종이름", "관찰날짜", "관찰장소", "행동특징"], difficulty: 2 },
+      { category: "도심에서 만나는 새", words: ["까마귀", "청둥오리", "왜가리", "박새"], difficulty: 3 },
+      { category: "새 관찰 주의 사항", words: ["둥지가까이가지않기", "정해진길걷기", "새울음흉내내지않기", "관찰거리두기"], difficulty: 4 },
+    ],
+  },
 ];
 
 export function getTodaysPuzzle(): Puzzle {
