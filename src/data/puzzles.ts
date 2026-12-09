@@ -3882,6 +3882,96 @@ export const puzzles: Puzzle[] = [
       { category: "새 관찰 주의 사항", words: ["둥지가까이가지않기", "정해진길걷기", "새울음흉내내지않기", "관찰거리두기"], difficulty: 4 },
     ],
   },
+  {
+    id: 430,
+    groups: [
+      { category: "기차표 예매 정보", words: ["출발역", "도착역", "탑승일", "좌석등급"], difficulty: 1 },
+      { category: "기차역 안내 시설", words: ["승강장대기의자", "철도역분실물센터", "역무원안내소", "유아휴게실"], difficulty: 2 },
+      { category: "열차 안 승객 편의", words: ["짐선반", "콘센트", "좌석등받이", "창가테이블"], difficulty: 3 },
+      { category: "기차 여행 예절", words: ["통화음량낮추기", "통로비워두기", "쓰레기챙기기", "하차준비미리하기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 431,
+    groups: [
+      { category: "수족관 대표 생물", words: ["클라운피시", "해마", "가오리", "바다거북"], difficulty: 1 },
+      { category: "수족관 전시 수조 유형", words: ["산호수조", "산호초수조", "해파리전시관", "터널수조"], difficulty: 2 },
+      { category: "생물 설명판 내용", words: ["서식해역", "먹이종류", "몸길이", "보호등급"], difficulty: 3 },
+      { category: "수족관 관람 예절", words: ["수조두드리지않기", "유리벽기대지않기", "관람통로뛰지않기", "손넣지않기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 432,
+    groups: [
+      { category: "도예 공방 기본 재료", words: ["찰흙", "도자기물레", "유약", "성형용고무헤라"], difficulty: 1 },
+      { category: "도자기 그릇 형태", words: ["커피잔", "국그릇", "화병", "밥그릇"], difficulty: 2 },
+      { category: "물레 성형 순서", words: ["흙반죽하기", "중심잡기", "형태만들기", "입구다듬기"], difficulty: 3 },
+      { category: "도자기 가마 굽기 단계", words: ["첫가마굽기", "유약바르기", "마감가마굽기", "완전히식히기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 433,
+    groups: [
+      { category: "태권도 보호 장비", words: ["몸통보호대", "머리보호구", "팔꿈치보호구", "정강이보호구"], difficulty: 1 },
+      { category: "태권도 품새 차기 동작", words: ["반달차기", "안차기", "바깥차기", "뒤후려차기"], difficulty: 2 },
+      { category: "태권도 기본 동작", words: ["준비서기", "아래막기", "몸통지르기", "얼굴막기"], difficulty: 3 },
+      { category: "태권도 수련 예절", words: ["입장인사", "도복단정히하기", "지시경청하기", "짝과인사하기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 434,
+    groups: [
+      { category: "벽화 제작 도구", words: ["롤러붓", "납작붓", "페인트트레이", "보양비닐"], difficulty: 1 },
+      { category: "벽화 밑그림 준비", words: ["벽면청소", "스케치그리기", "색상배치정하기", "윤곽선표시"], difficulty: 2 },
+      { category: "벽화 표현 기법", words: ["명암표현", "색면나누기", "반복무늬", "원근표현"], difficulty: 3 },
+      { category: "벽화 완성 뒤 관리", words: ["붓세척", "페인트뚜껑닫기", "작업장환기", "건조상태확인"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 435,
+    groups: [
+      { category: "자동차 정비 점검 장비", words: ["차량정비용리프트", "진단기", "토크렌치", "공기압측정기"], difficulty: 1 },
+      { category: "자동차 정기 교체 부품", words: ["변속기오일", "점화플러그", "연료필터", "에어컨필터"], difficulty: 2 },
+      { category: "자동차 정비 요청 내용", words: ["이상소음확인", "경고등점검", "타이어마모확인", "냉각수점검"], difficulty: 3 },
+      { category: "자동차 정비 완료 확인", words: ["정비내역서받기", "시험주행하기", "비용결제하기", "다음점검일기록하기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 436,
+    groups: [
+      { category: "스키장 기본 장비", words: ["활강용스키", "스키고정구", "스키헬멧", "방수스키복"], difficulty: 1 },
+      { category: "스키장 슬로프 특징", words: ["완만한슬로프", "굽이진슬로프", "가파른슬로프", "모굴슬로프"], difficulty: 2 },
+      { category: "리프트 탑승 준비", words: ["폴스트랩풀기", "안전바내리기", "탑승선맞추기", "하차지점확인"], difficulty: 3 },
+      { category: "스키 활강 안전 수칙", words: ["앞사람거리두기", "코스중앙멈추지않기", "속도조절하기", "역주행하지않기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 437,
+    groups: [
+      { category: "꽃집 절화 종류", words: ["스위트피", "스톡", "라넌큘러스", "알스트로메리아"], difficulty: 1 },
+      { category: "생화 꽃다발 포장 재료", words: ["크라프트지", "새틴리본", "철사끈", "보습지"], difficulty: 2 },
+      { category: "화병 꽃 관리법", words: ["물매일갈기", "줄기비스듬히자르기", "잎물에잠기지않게하기", "직사광선피하기"], difficulty: 3 },
+      { category: "꽃 주문 확인 사항", words: ["수령일", "수령시간", "꽃색상", "예산금액"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 438,
+    groups: [
+      { category: "피아노 기본 구성", words: ["흰건반", "검은건반", "피아노다리", "건반덮개"], difficulty: 1 },
+      { category: "피아노 악보 기호", words: ["높은음자리표", "낮은음자리표", "마디줄", "쉼표"], difficulty: 2 },
+      { category: "피아노 연주 전 준비", words: ["손가락스트레칭", "박자소리내기", "손모양확인", "악보페이지넘길곳확인"], difficulty: 3 },
+      { category: "피아노 레슨 뒤 연습", words: ["연습곡표시", "메트로놈사용", "어려운마디반복", "연습일지쓰기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 439,
+    groups: [
+      { category: "텃밭 채소 모종", words: ["케일", "치커리", "콜라비", "공심채"], difficulty: 1 },
+      { category: "텃밭 가꾸기 도구", words: ["모종삽날", "물조리개", "작물지지대", "유기질비료"], difficulty: 2 },
+      { category: "채소 재배 관리", words: ["곁순따기", "잡초제거하기", "흙북돋우기", "병든잎제거"], difficulty: 3 },
+      { category: "채소 수확 준비", words: ["수확바구니", "가위소독", "수확시기확인", "세척용대야"], difficulty: 4 },
+    ],
+  },
 ];
 
 export function getTodaysPuzzle(): Puzzle {
