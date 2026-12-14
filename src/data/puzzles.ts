@@ -3972,6 +3972,96 @@ export const puzzles: Puzzle[] = [
       { category: "채소 수확 준비", words: ["수확바구니", "가위소독", "수확시기확인", "세척용대야"], difficulty: 4 },
     ],
   },
+  {
+    id: 440,
+    groups: [
+      { category: "소방서 차량과 장비", words: ["화학소방차", "고가사다리차", "산소호흡기", "열화상카메라"], difficulty: 1 },
+      { category: "화재 대피 때 행동", words: ["비상계단이용", "젖은수건으로입가리기", "연기반대방향이동", "엘리베이터피하기"], difficulty: 2 },
+      { category: "소화기 사용 순서", words: ["안전핀뽑기", "노즐잡기", "불뿌리향하기", "손잡이누르기"], difficulty: 3 },
+      { category: "소방서 견학에서 배우는 직업", words: ["구급대원", "화재조사관", "구조대원", "상황실요원"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 441,
+    groups: [
+      { category: "법정에 있는 사람", words: ["주심판사", "배석판사", "검찰관", "피고인"], difficulty: 1 },
+      { category: "법정의 자리", words: ["증언대", "변호인석", "방청좌석", "판사단상"], difficulty: 2 },
+      { category: "재판 방청 전 준비", words: ["방청일정확인", "신분증지참", "입장시간맞추기", "법정호수확인"], difficulty: 3 },
+      { category: "법정 방청 예절", words: ["휴대전화전원끄기", "재판중말하지않기", "사진촬영하지않기", "재판장지시따르기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 442,
+    groups: [
+      { category: "기상 관측 기구", words: ["노점계", "적설계", "일사계", "증발계"], difficulty: 1 },
+      { category: "일기 예보에 쓰는 자료", words: ["기상위성영상", "위성사진", "등압선지도", "수치예보모델"], difficulty: 2 },
+      { category: "관측소가 재는 값", words: ["기온", "상대습도", "강우강도", "기압"], difficulty: 3 },
+      { category: "기상특보 발령 단계", words: ["황사주의보", "대설경보", "폭염주의보", "강풍경보"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 443,
+    groups: [
+      { category: "수산물 경매 생선", words: ["참조기", "갈치", "광어", "소라"], difficulty: 1 },
+      { category: "수산물 경매장 도구", words: ["경매종", "방수장화", "얼음삽", "운반수레"], difficulty: 2 },
+      { category: "생선 신선도 확인", words: ["아가미색보기", "눈투명도확인", "살탄력눌러보기", "비린내맡아보기"], difficulty: 3 },
+      { category: "낙찰 뒤 처리 절차", words: ["낙찰표받기", "대금정산", "상자포장", "냉장차상차"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 444,
+    groups: [
+      { category: "도로 진행 방향 기호", words: ["직진화살표", "좌회전화살표", "우회전화살표", "유턴화살표"], difficulty: 1 },
+      { category: "보행자 안전 표지", words: ["횡단보도표지", "어린이보호구역", "보행자전용길", "육교안내"], difficulty: 2 },
+      { category: "운전자 규제 표지", words: ["진입금지", "주차금지", "속도제한", "유턴금지"], difficulty: 3 },
+      { category: "교차로 진로 표지", words: ["좌회전전용", "우회전전용", "직진전용", "차로변경금지"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 445,
+    groups: [
+      { category: "주택 리모델링 공구", words: ["전동드릴", "수평자", "줄긋개", "실리콘건"], difficulty: 1 },
+      { category: "벽지 시공 준비물", words: ["도배풀", "도배용칼", "도배솔", "이음매롤러"], difficulty: 2 },
+      { category: "욕실 교체 설비", words: ["세면볼", "샤워수전", "배수트랩", "환풍기"], difficulty: 3 },
+      { category: "공사 전 이웃 배려", words: ["공사일정알리기", "소음시간지키기", "공용복도보호", "폐기물바로치우기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 446,
+    groups: [
+      { category: "영상 편집 프로그램 기능", words: ["클립자르기", "장면붙이기", "자막넣기", "오디오게인조절"], difficulty: 1 },
+      { category: "촬영본 파일 관리", words: ["폴더분류", "파일이름정리", "원본백업", "버전기록"], difficulty: 2 },
+      { category: "영상 색보정 항목", words: ["밝기", "검정점", "그림자", "색온도"], difficulty: 3 },
+      { category: "완성 영상 내보내기", words: ["해상도선택", "파일형식지정", "인코딩시작", "재생확인"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 447,
+    groups: [
+      { category: "재활용 센터 분류 품목", words: ["무색페트용기", "음료캔", "골판지", "폐건전지"], difficulty: 1 },
+      { category: "플라스틱 배출 전 처리", words: ["내용물비우기", "물로헹구기", "라벨떼기", "재질별나누기"], difficulty: 2 },
+      { category: "재활용 선별 장비", words: ["자력선별기", "압축기", "컨베이어벨트", "광학선별기"], difficulty: 3 },
+      { category: "재활용품 수거 과정", words: ["수거차량도착", "선별장반입", "품목분리", "재생원료출하"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 448,
+    groups: [
+      { category: "철물점에서 파는 고정 부품", words: ["목재나사", "육각볼트", "평와셔", "앵커핀"], difficulty: 1 },
+      { category: "철물점 측정 도구", words: ["접이식자", "수직추", "두께게이지", "레이저거리측정기"], difficulty: 2 },
+      { category: "문 손잡이 교체 부품", words: ["레버핸들", "래치", "스트라이크판", "사각심"], difficulty: 3 },
+      { category: "철물 구매 전 확인", words: ["필요수량세기", "규격재기", "설치장소사진찍기", "호환여부묻기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 449,
+    groups: [
+      { category: "국악 관현악기", words: ["단소", "편종", "편경", "특종"], difficulty: 1 },
+      { category: "국악 장단", words: ["굿거리", "휘모리", "세마치", "도드리"], difficulty: 2 },
+      { category: "국악 공연장 관람 준비", words: ["공연시간확인", "좌석번호찾기", "공연안내책읽기", "입장권제시"], difficulty: 3 },
+      { category: "국악 공연 관람 예절", words: ["연주중대화삼가기", "박수타이밍지키기", "좌석이동자제", "휴대전화무음설정"], difficulty: 4 },
+    ],
+  },
 ];
 
 export function getTodaysPuzzle(): Puzzle {
