@@ -4062,6 +4062,96 @@ export const puzzles: Puzzle[] = [
       { category: "국악 공연 관람 예절", words: ["연주중대화삼가기", "박수타이밍지키기", "좌석이동자제", "휴대전화무음설정"], difficulty: 4 },
     ],
   },
+  {
+    id: 450,
+    groups: [
+      { category: "한지 공예에 쓰는 종이", words: ["창호지", "색한지", "닥종이", "운용지"], difficulty: 1 },
+      { category: "한지 공예 기본 도구", words: ["풀솔", "한지재단가위", "접착매트", "눌림막대"], difficulty: 2 },
+      { category: "한지로 만드는 표현 기법", words: ["한지찢기", "한지꼬기", "한지겹치기", "한지구기기"], difficulty: 3 },
+      { category: "한지 작품 완성 뒤 작업", words: ["작품말리기", "가장자리다듬기", "뒷면보강하기", "액자에넣기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 451,
+    groups: [
+      { category: "벌통 안의 꿀벌", words: ["산란여왕벌", "채집일벌", "교미수벌", "꿀벌유충"], difficulty: 1 },
+      { category: "양봉에 쓰는 장비", words: ["소초집게", "봉개도", "벌털이", "꿀저장통"], difficulty: 2 },
+      { category: "꿀을 채취하는 순서", words: ["소초광꺼내기", "밀랍뚜껑벗기기", "원심분리하기", "꿀거르기"], difficulty: 3 },
+      { category: "양봉장에서 지킬 안전 수칙", words: ["보호망모자쓰기", "향수바르지않기", "벌통앞가로막지않기", "쏘인곳바로살피기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 452,
+    groups: [
+      { category: "오케스트라 관악기", words: ["잉글리시호른", "콘트라바순", "피콜로", "베이스클라리넷"], difficulty: 1 },
+      { category: "오케스트라 타악기", words: ["차임벨", "슬랩스틱", "브레이크드럼", "귀로"], difficulty: 2 },
+      { category: "지휘자가 악단에 주는 신호", words: ["시작알리기", "셈여림표현", "빠르기바꾸기", "연주멈추기"], difficulty: 3 },
+      { category: "오케스트라 공연 전 단원 준비", words: ["악기조율하기", "보면대높이맞추기", "악보순서확인", "연주복갈아입기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 453,
+    groups: [
+      { category: "카누의 구성 부분", words: ["뱃머리", "배꼬리", "배옆면", "바닥뼈"], difficulty: 1 },
+      { category: "카누 타기 안전 장비", words: ["패들리시", "구조투척줄", "물빠짐통", "방수지도통"], difficulty: 2 },
+      { category: "카누를 앞으로 움직이는 법", words: ["J스트로크", "프라이스트로크", "크로스보우드로", "크로스보우러더"], difficulty: 3 },
+      { category: "카누 출발 전 확인할 것", words: ["수위확인", "바람방향확인", "동승자역할정하기", "구명장비맞춰입기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 454,
+    groups: [
+      { category: "골프채 종류", words: ["치핑웨지", "로브웨지", "유틸리티클럽", "주니어클럽"], difficulty: 1 },
+      { category: "골프 코스의 구역", words: ["에이프런", "티마커", "해저드", "카트도로"], difficulty: 2 },
+      { category: "골프에서 공을 치는 방법", words: ["페이드샷", "드로샷", "칩샷", "로브샷"], difficulty: 3 },
+      { category: "골프장 라운드 예절", words: ["뒤팀길비켜주기", "벙커모래고르기", "깃발대조심하기", "휴대전화무음두기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 455,
+    groups: [
+      { category: "로봇 경진대회 로봇 부품", words: ["서보모터", "초음파센서", "마이크로컨트롤러", "바퀴모듈"], difficulty: 1 },
+      { category: "로봇을 조립할 때 쓰는 공구", words: ["토크드라이버", "세라믹핀셋", "열수축기", "전선압착기"], difficulty: 2 },
+      { category: "로봇 주행 코드를 만들 때 정하는 것", words: ["출발조건", "센서기준값", "회전각도", "정지조건"], difficulty: 3 },
+      { category: "로봇 경기 전 점검", words: ["배터리충전량확인", "모터회전확인", "센서반응시험", "예비부품챙기기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 456,
+    groups: [
+      { category: "응급실에서 쓰는 측정 장비", words: ["맥박산소측정기", "자동혈압계", "체온계", "심전도기"], difficulty: 1 },
+      { category: "응급실 환자 분류 기준", words: ["호흡상태", "의식수준", "통증정도", "출혈여부"], difficulty: 2 },
+      { category: "응급실 접수 뒤 절차", words: ["문진받기", "활력징후재기", "중증도분류받기", "진료구역안내받기"], difficulty: 3 },
+      { category: "응급실에서 보호자가 할 일", words: ["복용약알리기", "증상시작시간말하기", "환자신분확인돕기", "의료진설명기록하기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 457,
+    groups: [
+      { category: "수족관에서 기르는 산호", words: ["사슴뿔산호", "접시산호", "망상산호", "꽃산호"], difficulty: 1 },
+      { category: "해수 수조를 관리하는 장치", words: ["섬프수조", "칼슘반응기", "자동보충기", "파도발생기"], difficulty: 2 },
+      { category: "해수 수조 물갈이 준비", words: ["인공해수녹이기", "새물온도맞추기", "염도맞추기", "바닥찌꺼기빼기"], difficulty: 3 },
+      { category: "해수어 먹이 줄 때 주의", words: ["소량씩나누기", "남은먹이건지기", "종류별먹이확인", "급여시간일정하게하기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 458,
+    groups: [
+      { category: "선박 조타실 장비", words: ["자이로컴퍼스", "항해용레이더", "전자해도표시장치", "선박자동식별장치"], difficulty: 1 },
+      { category: "배가 정박할 때 쓰는 장비", words: ["앵커체인", "계류비트", "방충재", "계류윈치"], difficulty: 2 },
+      { category: "선박 출항 전 확인 사항", words: ["연료량점검", "기상통보확인", "항로계획확인", "통신장비시험"], difficulty: 3 },
+      { category: "배 위에서 비상 상황을 알리는 법", words: ["경보음울리기", "조난신호보내기", "구명정내리기", "승객집결안내"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 459,
+    groups: [
+      { category: "국립공원 탐방 안내 시설", words: ["탐방안내소", "대피소", "탐방로이정표", "야영장"], difficulty: 1 },
+      { category: "국립공원 탐방 배낭 물품", words: ["정수알약", "응급담요", "지도케이스", "야생동물퇴치종"], difficulty: 2 },
+      { category: "탐방로에서 만나는 자연 흔적", words: ["동물발자국", "깃털", "낙엽", "솔방울"], difficulty: 3 },
+      { category: "국립공원 자연을 지키는 행동", words: ["지정탐방로걷기", "야생화꺾지않기", "야생동물접촉피하기", "소리낮추기"], difficulty: 4 },
+    ],
+  },
 ];
 
 export function getTodaysPuzzle(): Puzzle {
