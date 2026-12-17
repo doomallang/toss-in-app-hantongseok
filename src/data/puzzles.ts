@@ -4152,6 +4152,96 @@ export const puzzles: Puzzle[] = [
       { category: "국립공원 자연을 지키는 행동", words: ["지정탐방로걷기", "야생화꺾지않기", "야생동물접촉피하기", "소리낮추기"], difficulty: 4 },
     ],
   },
+  {
+    id: 460,
+    groups: [
+      { category: "나전칠기에 쓰는 자개 재료", words: ["전복껍데기", "소라껍데기", "진주조개껍데기", "복자개"], difficulty: 1 },
+      { category: "나전칠기 작업 도구", words: ["실톱", "줄칼", "자개칼", "옻칠붓"], difficulty: 2 },
+      { category: "나전칠기 장식 기법", words: ["끊음질", "줄음질", "타찰법", "상감법"], difficulty: 3 },
+      { category: "나전칠기 완성 순서", words: ["밑그림옮기기", "자개오리기", "옻칠바르기", "광내기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 461,
+    groups: [
+      { category: "스쿼시 코트의 면", words: ["전면벽", "왼쪽벽", "오른쪽벽", "뒷벽"], difficulty: 1 },
+      { category: "스쿼시에서 쓰는 장비", words: ["스쿼시채", "스쿼시공", "안구보호안경", "손목밴드"], difficulty: 2 },
+      { category: "스쿼시의 대표 샷", words: ["스트레이트드라이브", "보스트", "스쿼시드롭", "로브"], difficulty: 3 },
+      { category: "스쿼시 경기 용어", words: ["PAR방식", "렛판정", "스트로크판정", "틴"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 462,
+    groups: [
+      { category: "휴대전화 안의 주요 부품", words: ["디스플레이패널", "배터리셀", "진동모터", "충전단자"], difficulty: 1 },
+      { category: "휴대전화 분해 도구", words: ["흡착컵", "오프닝픽", "정밀드라이버", "가열패드"], difficulty: 2 },
+      { category: "휴대전화 수리가 필요한 증상", words: ["터치먹통", "급격한방전", "충전불량", "스피커무음"], difficulty: 3 },
+      { category: "휴대전화 수리 맡기기 전 할 일", words: ["데이터백업", "전원끄기", "잠금암호기록", "수리비견적확인"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 463,
+    groups: [
+      { category: "컬링 팀의 선수 역할", words: ["리드", "세컨드", "서드", "스킵"], difficulty: 1 },
+      { category: "컬링에서 구사하는 샷", words: ["드로우", "테이크아웃", "가드", "프리즈"], difficulty: 2 },
+      { category: "컬링 선수가 신는 장비", words: ["슬라이더", "그리퍼", "슈즈커버", "발보호대"], difficulty: 3 },
+      { category: "컬링 득점 구역 표식", words: ["버튼", "사피트원", "팔피트원", "십이피트원"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 464,
+    groups: [
+      { category: "소프트웨어 테스트 단계", words: ["단위테스트", "통합테스트", "시스템테스트", "인수테스트"], difficulty: 1 },
+      { category: "앱에서 발견하는 오류 유형", words: ["앱강제종료", "화면멈춤", "데이터손상", "화면배치깨짐"], difficulty: 2 },
+      { category: "앱 출시 페이지에 준비할 것", words: ["앱아이콘", "출시노트", "개인정보처리방침", "스토어스크린샷"], difficulty: 3 },
+      { category: "오류 보고서에 기록할 정보", words: ["재현절차", "기대결과", "실제결과", "기기정보"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 465,
+    groups: [
+      { category: "경찰의 주요 업무 분야", words: ["순찰", "교통단속", "범죄수사", "과학수사"], difficulty: 1 },
+      { category: "경찰관이 휴대하는 장비", words: ["수갑", "무전기", "보디캠", "호루라기"], difficulty: 2 },
+      { category: "사건 신고 때 알려야 할 정보", words: ["발생장소", "발생시각", "인상착의", "증거유무"], difficulty: 3 },
+      { category: "분실 신고 뒤 챙길 일", words: ["접수번호보관", "연락처남기기", "분실물조회", "찾은물건반납신고"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 466,
+    groups: [
+      { category: "색소폰의 종류", words: ["소프라노색소폰", "알토색소폰", "테너색소폰", "바리톤색소폰"], difficulty: 1 },
+      { category: "색소폰 연주에 필요한 부속품", words: ["갈대리드", "리거처", "색소폰마우스피스", "넥스트랩"], difficulty: 2 },
+      { category: "색소폰 기본 연주법", words: ["엠부슈어", "텅잉", "롱톤", "비브라토"], difficulty: 3 },
+      { category: "색소폰 연주 뒤 관리", words: ["스왑통과시키기", "코르크기름바르기", "패드물기제거", "케이스보관"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 467,
+    groups: [
+      { category: "양모 펠트 공예에 쓰는 양모", words: ["메리노울", "코리데일울", "펠팅울", "카드울"], difficulty: 1 },
+      { category: "양모 펠트 공예 도구", words: ["펠팅니들", "폼매트", "가죽골무", "펠트핀셋"], difficulty: 2 },
+      { category: "양모 펠트로 만드는 소품", words: ["동물인형", "가방장식", "열쇠고리", "벽장식"], difficulty: 3 },
+      { category: "양모 펠트 작품 제작 순서", words: ["도안그리기", "양모겹치기", "바늘로엉키기", "표면매만지기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 468,
+    groups: [
+      { category: "식물 표본에서 관찰하는 부분", words: ["잎맥", "줄기마디", "잎자루", "뿌리털"], difficulty: 1 },
+      { category: "식물 표본을 누르는 도구", words: ["식물압착기", "신문지", "흡수지", "통풍판"], difficulty: 2 },
+      { category: "식물 표본 라벨에 쓰는 정보", words: ["채집날짜", "채집지", "국명", "채집자이름"], difficulty: 3 },
+      { category: "식물 표본 제작 순서", words: ["식물고르기", "형태펴기", "종이사이에끼우기", "완전히말리기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 469,
+    groups: [
+      { category: "하모니카의 종류", words: ["다이아토닉하모니카", "크로매틱하모니카", "트레몰로하모니카", "베이스하모니카"], difficulty: 1 },
+      { category: "하모니카의 구성 부품", words: ["리드플레이트", "커버플레이트", "콤", "고정나사"], difficulty: 2 },
+      { category: "하모니카 연주 기법", words: ["블로잉", "드로잉", "밴딩", "오버블로우"], difficulty: 3 },
+      { category: "하모니카 연주 뒤 관리", words: ["침털기", "마른천닦기", "통풍보관", "리드상태점검"], difficulty: 4 },
+    ],
+  },
 ];
 
 export function getTodaysPuzzle(): Puzzle {
