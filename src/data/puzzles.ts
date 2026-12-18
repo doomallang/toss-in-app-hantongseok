@@ -4242,6 +4242,96 @@ export const puzzles: Puzzle[] = [
       { category: "하모니카 연주 뒤 관리", words: ["침털기", "마른천닦기", "통풍보관", "리드상태점검"], difficulty: 4 },
     ],
   },
+  {
+    id: 470,
+    groups: [
+      { category: "전통 부채의 종류", words: ["합죽선", "둥근부채", "접선", "방구부채"], difficulty: 1 },
+      { category: "전통 부채 만들기 재료", words: ["대나무살", "한지", "부채선", "풀"], difficulty: 2 },
+      { category: "전통 부채에 그리는 소재", words: ["해태", "모란", "학", "십장생"], difficulty: 3 },
+      { category: "전통 부채 제작 순서", words: ["대나무쪼개기", "살엮기", "한지붙이기", "그림그리기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 471,
+    groups: [
+      { category: "혼성 합창의 성부", words: ["여성고음", "여성저음", "남성고음", "남성저음"], difficulty: 1 },
+      { category: "합창 지휘자가 하는 동작", words: ["박자젓기", "시작신호주기", "강약표현", "마침표시"], difficulty: 2 },
+      { category: "합창 연습 전 발성법", words: ["허밍", "립트릴", "스케일연습", "횡격막호흡"], difficulty: 3 },
+      { category: "합창 무대에서 지킬 예절", words: ["지휘자보기", "악보넘기는소리줄이기", "옆사람목소리듣기", "끝까지자세유지"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 472,
+    groups: [
+      { category: "실내 조명의 종류", words: ["펜던트등", "매입등", "스탠드등", "벽등"], difficulty: 1 },
+      { category: "조명 기구의 주요 부품", words: ["LED모듈", "소켓", "확산판", "전원선"], difficulty: 2 },
+      { category: "공간별 알맞은 조명", words: ["식탁펜던트", "독서스탠드", "현관센서등", "욕실방습등"], difficulty: 3 },
+      { category: "조명 설치 전 확인할 사항", words: ["차단기내리기", "천장하중확인", "배선상태점검", "전구규격확인"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 473,
+    groups: [
+      { category: "와인 잔의 종류", words: ["보르도잔", "부르고뉴잔", "튜립잔", "샴페인쿠페"], difficulty: 1 },
+      { category: "와인 맛을 설명하는 말", words: ["산도", "타닌", "바디", "당도"], difficulty: 2 },
+      { category: "와인에 어울리는 음식", words: ["스테이크", "굴", "치즈", "초콜릿"], difficulty: 3 },
+      { category: "와인 보관 시 지킬 점", words: ["빛피하기", "병눕혀두기", "온도일정하게하기", "진동줄이기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 474,
+    groups: [
+      { category: "체스의 기물", words: ["king", "queen", "rook", "bishop"], difficulty: 1 },
+      { category: "체스 기물의 이동 방식", words: ["나이트L자이동", "룩직선이동", "비숍대각선이동", "킹한칸이동"], difficulty: 2 },
+      { category: "체스의 특수 규칙", words: ["캐슬링", "앙파상", "프로모션", "스테일메이트"], difficulty: 3 },
+      { category: "체스 대국 기록에 쓰는 기호", words: ["체크기호", "체크메이트기호", "잡기기호", "캐슬링기호"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 475,
+    groups: [
+      { category: "전통 장을 담그는 재료", words: ["메줏가루", "염수", "우물물", "건고추"], difficulty: 1 },
+      { category: "장독대에 두는 항아리", words: ["간장항아리", "된장항아리", "고추장항아리", "청국장항아리"], difficulty: 2 },
+      { category: "장을 관리할 때 하는 일", words: ["메주건지기", "간장달이기", "된장뒤집기", "항아리뚜껑닦기"], difficulty: 3 },
+      { category: "장 담그기에 알맞은 날씨", words: ["맑은날", "건조한날", "바람부는날", "일교차큰날"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 476,
+    groups: [
+      { category: "로드자전거의 주요 부품", words: ["스템", "브레이크후드", "앞변속기", "체인텐셔너"], difficulty: 1 },
+      { category: "자전거 장거리 주행 물품", words: ["하이드레이션팩", "예비튜브", "CO2인플레이터", "젤리보충식"], difficulty: 2 },
+      { category: "자전거 오르막 주행 요령", words: ["낮은기어쓰기", "상체숙이기", "일정한호흡", "페달원그리기"], difficulty: 3 },
+      { category: "자전거 라이딩 뒤 점검", words: ["체인닦기", "공기압측정", "림마모확인", "볼트조임확인"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 477,
+    groups: [
+      { category: "주방 칼의 종류", words: ["셰프나이프", "페티나이프", "톱니칼", "사시미칼"], difficulty: 1 },
+      { category: "칼 손질에 쓰는 도구", words: ["숫돌", "연마봉", "칼갈이", "마른행주"], difficulty: 2 },
+      { category: "식재료별 알맞은 칼질", words: ["채썰기", "다지기", "깍둑썰기", "어슷썰기"], difficulty: 3 },
+      { category: "칼 사용 시 지킬 안전 수칙", words: ["도마위에서썰기", "칼날안쪽으로옮기기", "젖은손닦기", "칼집에보관하기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 478,
+    groups: [
+      { category: "인쇄물의 기본 구성 요소", words: ["표제지", "헌사", "머리말", "찾아보기"], difficulty: 1 },
+      { category: "인쇄 전 교정에서 살필 것", words: ["오탈자", "줄바꿈", "쪽번호", "이미지해상도"], difficulty: 2 },
+      { category: "인쇄 방식의 종류", words: ["옵셋인쇄", "활판인쇄", "콜로타이프", "리소그래프"], difficulty: 3 },
+      { category: "책 제본 방식", words: ["무선제본", "중철제본", "양장제본", "스프링제본"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 479,
+    groups: [
+      { category: "경매에서 쓰는 사람 이름", words: ["입찰진행요원", "출품자", "응찰자", "낙찰자"], difficulty: 1 },
+      { category: "경매 진행 순서", words: ["물품확인", "시작가제시", "호가올리기", "낙찰선언"], difficulty: 2 },
+      { category: "미술품 상태를 설명하는 말", words: ["진품", "복제품", "컨디션리포트", "출처"], difficulty: 3 },
+      { category: "경매 낙찰 뒤 할 일", words: ["낙찰서서명", "대금결제", "작품보험가입", "운송일정조율"], difficulty: 4 },
+    ],
+  },
 ];
 
 export function getTodaysPuzzle(): Puzzle {
