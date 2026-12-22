@@ -4332,6 +4332,96 @@ export const puzzles: Puzzle[] = [
       { category: "경매 낙찰 뒤 할 일", words: ["낙찰서서명", "대금결제", "작품보험가입", "운송일정조율"], difficulty: 4 },
     ],
   },
+  {
+    id: 480,
+    groups: [
+      { category: "파스타 면의 종류", words: ["리가토니", "오레키에테", "카바타피", "파르팔레"], difficulty: 1 },
+      { category: "생면 반죽에 넣는 재료", words: ["세몰리나가루", "달걀노른자", "듀럼밀가루", "반죽용물"], difficulty: 2 },
+      { category: "생면을 만드는 순서", words: ["반죽치대기", "반죽휴지시키기", "밀대로펴기", "면썰기"], difficulty: 3 },
+      { category: "파스타 소스의 종류", words: ["볼로네제", "알프레도", "페스토", "아라비아타"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 481,
+    groups: [
+      { category: "전기차 충전 방식", words: ["완속충전", "급속충전", "초급속충전", "이동형충전"], difficulty: 1 },
+      { category: "전기차 충전에 쓰는 기기", words: ["충전기본체", "전력계", "충전건", "충전카드"], difficulty: 2 },
+      { category: "충전 시작 전 확인할 사항", words: ["충전구위치확인", "충전구덮개열기", "케이블손상점검", "차종호환성확인"], difficulty: 3 },
+      { category: "충전 앱에서 확인하는 정보", words: ["충전소위치", "이용가능여부", "충전요금", "충전완료알림"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 482,
+    groups: [
+      { category: "대금의 구멍", words: ["취구", "청공", "지공", "칠성공"], difficulty: 1 },
+      { category: "대금 연주에 쓰는 재료", words: ["대나무관", "갈대청", "청풀", "감개실"], difficulty: 2 },
+      { category: "대금의 대표 연주 기법", words: ["청울리기", "요성", "퇴성", "추성"], difficulty: 3 },
+      { category: "대금 연주 뒤 관리", words: ["청상태살피기", "관안쪽닦기", "습기말리기", "전용집에넣기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 483,
+    groups: [
+      { category: "필름 사진의 종류", words: ["흑백필름", "컬러네거필름", "슬라이드필름", "일회용카메라"], difficulty: 1 },
+      { category: "필름 현상에 쓰는 도구", words: ["현상탱크", "필름릴", "약품온도계", "필름집게"], difficulty: 2 },
+      { category: "필름 현상에 쓰는 약품", words: ["현상액", "정지액", "정착액", "수세촉진제"], difficulty: 3 },
+      { category: "필름 현상의 주요 순서", words: ["암백에서필름감기", "약품온도맞추기", "정해진시간흔들기", "필름말리기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 484,
+    groups: [
+      { category: "해양 구조에 쓰는 장비", words: ["구조보트", "구명보드", "투척줄", "잠수헬멧"], difficulty: 1 },
+      { category: "바다에서 보내는 구조 신호", words: ["불꽃신호기", "구조무전", "호루라기신호", "신호거울반사"], difficulty: 2 },
+      { category: "물에 빠진 사람을 도울 때 할 일", words: ["구명부환던지기", "안전한곳으로유도하기", "호흡상태확인", "체온유지하기"], difficulty: 3 },
+      { category: "구조 보트 출항 전 점검", words: ["연료량확인", "통신장비점검", "구급상자확인", "기상특보확인"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 485,
+    groups: [
+      { category: "집에서 기르기 좋은 버섯", words: ["양송이버섯", "목이버섯", "만가닥버섯", "노루궁뎅이버섯"], difficulty: 1 },
+      { category: "버섯 재배에 쓰는 재료", words: ["버섯배지", "버섯종균", "재배봉", "습도측정기"], difficulty: 2 },
+      { category: "버섯이 잘 자라는 환경", words: ["높은습도", "서늘한온도", "간접광", "공기순환"], difficulty: 3 },
+      { category: "버섯을 수확할 때 하는 일", words: ["갓모양확인", "밑동비틀기", "이물질털기", "통풍용기에담기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 486,
+    groups: [
+      { category: "만두의 종류", words: ["고기만두", "김치만두", "새우만두", "채소만두"], difficulty: 1 },
+      { category: "만두소에 넣는 재료", words: ["다진돼지고기", "부추", "두부", "당면"], difficulty: 2 },
+      { category: "만두를 빚을 때 하는 동작", words: ["만두피에소올리기", "가장자리에물묻히기", "주름잡기", "끝맞붙이기"], difficulty: 3 },
+      { category: "만두를 익히는 방법", words: ["찜기에찌기", "물에삶기", "팬에굽기", "기름에튀기기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 487,
+    groups: [
+      { category: "피아노 조율에 쓰는 도구", words: ["조율망치", "음차", "뮤트고무", "조율레버"], difficulty: 1 },
+      { category: "피아노 안의 주요 부품", words: ["피아노줄", "해머", "댐퍼", "음향판"], difficulty: 2 },
+      { category: "피아노 조율에서 맞추는 것", words: ["기준음높이", "옥타브간격", "현의장력", "화음울림"], difficulty: 3 },
+      { category: "피아노 조율 뒤 확인할 점", words: ["건반반응확인", "페달작동확인", "잡음듣기", "조율기록남기기"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 488,
+    groups: [
+      { category: "유성우 관측에 쓰는 물건", words: ["별자리판", "야광시계", "붉은손전등", "기록수첩"], difficulty: 1 },
+      { category: "유성우를 설명하는 말", words: ["복사점", "유성체", "화구", "잔광"], difficulty: 2 },
+      { category: "유성우 관측에 알맞은 조건", words: ["달빛적은밤", "구름없는하늘", "도시불빛적은곳", "넓게트인시야"], difficulty: 3 },
+      { category: "유성을 본 뒤 기록할 정보", words: ["발견시각", "이동방향", "관측개수", "색깔"], difficulty: 4 },
+    ],
+  },
+  {
+    id: 489,
+    groups: [
+      { category: "연의 종류", words: ["방패연", "가오리연", "꼬리연", "액막이연"], difficulty: 1 },
+      { category: "연을 만드는 재료", words: ["연살대", "가벼운종이", "연실", "풀칠붓"], difficulty: 2 },
+      { category: "연을 띄울 때 하는 동작", words: ["바람방향살피기", "연줄풀기", "연줄당기기", "실감개돌리기"], difficulty: 3 },
+      { category: "연날리기 뒤 하는 정리", words: ["연줄감기", "연살대점검", "종이찢어진곳붙이기", "건조한곳보관"], difficulty: 4 },
+    ],
+  },
 ];
 
 export function getTodaysPuzzle(): Puzzle {
